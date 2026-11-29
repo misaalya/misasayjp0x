@@ -1,26 +1,35 @@
 ---
 import MainLayout from "./MainLayout.astro";
 import FormattedDate from "../components/FormattedDate.astro";
+
 const { title, pubDate, updatedDate } = Astro.props;
 ---
 
-<MainLayout>
-    <main class="font-mono mt-16 w-full max-w-4xl mx-auto px-4 text-white">
-        <span class="mb-5 inline-block text-dimmed-2 hover:underline underline-offset-4 decoration-dotted"><a href="/">{'<-'} {title}</a></span>
+<MainLayout title={title} bodyClass="">
+    <main class="font-mono w-full max-w-3xl mx-auto px-3.5 sm:px-8 md:px-10 py-8 sm:py-16 text-white">
+        <span class="mb-6 inline-block">
+            <a href="/" class="group inline-flex items-center gap-1.5 text-sm sm:text-base text-dimmed-2 hover:text-white">
+                <span class="group-hover:underline underline-offset-4 decoration-dotted">{'<-'}</span>
+                <span class="group-hover:underline underline-offset-4 decoration-dotted">
+                    {title}
+                </span>
+            </a>
+        </span>
+
         <article>
-            <header class="mb-8 flex justify-between items-baseline gap-4">
-                <h1 class="text-3xl font-bold tracking-tight">{title}</h1>
-                <div class="text-sm shrink-0">
+            <header class="mb-8 flex flex-col sm:flex-row sm:justify-between sm:items-baseline gap-2 sm:gap-6">
+                <h1 class="text-2xl sm:text-3xl font-bold tracking-tight leading-snug">{title}</h1>
+                <div class="text-sm text-dimmed-2 shrink-0">
                     <FormattedDate date={pubDate} />
                     {updatedDate && (
-                        <div class="last-updated-on">
+                        <div class="last-updated-on text-xs mt-0.5">
                             Last updated on <FormattedDate date={updatedDate} />
                         </div>
                     )}
                 </div>
             </header>
 
-            <div class="prose prose-invert max-w-none [&_*]:text-white">
+            <div class="prose prose-sm sm:prose-base prose-invert max-w-none [&_*]:text-white">
                 <slot />
             </div>
         </article>
