@@ -2,7 +2,7 @@
 @plugin "@tailwindcss/typography";
 
 @theme {
-    --color-base-background: #31304b;
+    --color-base-background: #26253e;
     --color-garis: #B98EB2;
     --color-dimmed-1: #CCCCCC;
     --color-dimmed-2: #B8B8B8;
