@@ -6,19 +6,22 @@ const { title, pubDate, updatedDate } = Astro.props;
 ---
 
 <MainLayout title={title} bodyClass="">
-    <main class="font-mono w-full max-w-3xl mx-auto px-3.5 sm:px-8 md:px-10 py-8 sm:py-16 text-white">
-        <span class="mb-6 inline-block">
-            <a href="/" class="group inline-flex items-center gap-1.5 text-sm sm:text-base text-dimmed-2 hover:text-white">
-                <span class="group-hover:underline underline-offset-4 decoration-dotted">{'<-'}</span>
-                <span class="group-hover:underline underline-offset-4 decoration-dotted">
-                    {title}
-                </span>
-            </a>
-        </span>
-
+    <main class="w-full max-w-3xl mx-auto px-3.5 sm:px-8 md:px-10 py-8 sm:py-16 text-white">
         <article>
             <header class="mb-8 flex flex-col sm:flex-row sm:justify-between sm:items-baseline gap-2 sm:gap-6">
-                <h1 class="text-2xl sm:text-3xl font-bold tracking-tight leading-snug">{title}</h1>
+                <h1 class="font-inter group font-bold tracking-tight leading-snug">
+                    <a href="/">
+                        <span class="lg:hidden border-b-2 lg:border-b-0 group-hover:inline group-hover:border-b-2 border-dotted">
+                            {'<-'}
+                        </span>
+                        <span>
+                            {" "}
+                        </span>
+                        <span class="border-b-2 lg:border-b-0  group-hover:border-b-2 border-dotted">
+                            {title}
+                        </span>
+                    </a>
+                </h1>
                 <div class="text-sm text-dimmed-2 shrink-0">
                     <FormattedDate date={pubDate} />
                     {updatedDate && (
@@ -29,7 +32,7 @@ const { title, pubDate, updatedDate } = Astro.props;
                 </div>
             </header>
 
-            <div class="prose prose-sm sm:prose-base prose-invert max-w-none [&_*]:text-white">
+            <div class="font-mono prose prose-sm sm:prose-base prose-invert max-w-none [&_*]:text-white [&_mark]:bg-green-600">
                 <slot />
             </div>
         </article>
