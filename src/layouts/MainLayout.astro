@@ -1,7 +1,7 @@
 ---
 import { Font } from 'astro:assets';
 import '../styles/global.css';
-
+import ClientRouter from 'astro/components/ClientRouter.astro';
 const { title, bodyClass = "flex mt-5 lg:mt-0 lg:items-center ml-5 lg:ml-0 lg:justify-center" } = Astro.props;
 ---
 
@@ -15,7 +15,7 @@ const { title, bodyClass = "flex mt-5 lg:mt-0 lg:items-center ml-5 lg:ml-0 lg:ju
     <link rel="sitemap" href="/sitemap-index.xml" />
     <meta name="generator" content={Astro.generator} />
     <Font cssVariable="--font-inter" preload />
-
+    <ClientRouter/>
     <!-- Primary Meta Tags -->
     <title>{title}</title>
     <meta name="description" content="welcome to my blog" />
