@@ -5,23 +5,20 @@ const { title, description, pubDate, updatedDate } = Astro.props;
 ---
 
 <MainLayout>
-    <main class="font-mono mt-16">
-        <article>
-			<div class="prose">
-				<div class="title text-white">
-					<div class="date">
-						<FormattedDate date={pubDate} />
-						{updatedDate && (
-							<div class="last-updated-on">
-								Last updated on <FormattedDate date={updatedDate} />
-							</div>
-						)}
-					</div>
-					<h1 class="text-white">{title}</h1>
-				</div>
-				<slot />
-			</div>
-		</article>
-        <slot/>
-    </main>
+  <main class="font-mono mt-16 w-full max-w-4xl mx-auto px-4">
+    <article class="prose prose-invert max-w-none [&_*]:text-white">
+      <div class="title mb-8">
+        <div class="date text-sm">
+          <FormattedDate date={pubDate} />
+          {updatedDate && (
+            <div class="last-updated-on">
+              Last updated on <FormattedDate date={updatedDate} />
+            </div>
+          )}
+        </div>
+        <h1>{title}</h1>
+      </div>
+      <slot />
+    </article>
+  </main>
 </MainLayout>
