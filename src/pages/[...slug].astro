@@ -15,6 +15,10 @@ const post = Astro.props;
 const { Content } = await render(post);
 ---
 
-<ArticleLayout>
-    <Content/> 
+<ArticleLayout {...post.data}>
+    <article class="
+        prose prose-invert
+    ">
+        <Content/> 
+    </article>
 </ArticleLayout>

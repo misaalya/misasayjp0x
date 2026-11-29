@@ -1,16 +1,14 @@
 ---
 import MainLayout from "./MainLayout.astro";
+import FormattedDate from '../components/FormattedDate.astro';
 const { title, description, pubDate, updatedDate } = Astro.props;
 ---
 
 <MainLayout>
-    <main class="text-white ml-96 mr-96 mt-16">
+    <main class="font-mono mt-16">
         <article>
-			<div class="hero-image">
-				{heroImage && <Image width={1020} height={510} src={heroImage} alt="" />}
-			</div>
 			<div class="prose">
-				<div class="title">
+				<div class="title text-white">
 					<div class="date">
 						<FormattedDate date={pubDate} />
 						{updatedDate && (
@@ -19,8 +17,7 @@ const { title, description, pubDate, updatedDate } = Astro.props;
 							</div>
 						)}
 					</div>
-					<h1>{title}</h1>
-					<hr />
+					<h1 class="text-white">{title}</h1>
 				</div>
 				<slot />
 			</div>
