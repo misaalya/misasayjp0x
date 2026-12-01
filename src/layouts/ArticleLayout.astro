@@ -10,11 +10,9 @@ const { title, pubDate, updatedDate } = Astro.props;
         <article>
             <header class="mb-8 flex flex-col sm:flex-row sm:justify-between sm:items-baseline gap-2 sm:gap-6">
                 <h1 class="">
-                    <a href="/">
-                        <span class="">
-                            {title}
-                        </span>
-                    </a>
+                    <span class="">
+                        {title}
+                    </span>
                 </h1>
                 <div class="text-sm text-dimmed-2 shrink-0">
                     <FormattedDate date={pubDate} />
@@ -26,7 +24,7 @@ const { title, pubDate, updatedDate } = Astro.props;
                 </div>
             </header>
 
-            <div class="">
+            <div>
                 <slot />
             </div>
         </article>
