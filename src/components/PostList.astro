@@ -15,7 +15,7 @@ console.log("ISI POST" + JSON.stringify(posts))
     <span class="text-white">[~]</span>
     <ul class=" flex flex-col text-dimmed-2">
         {posts.map( post =>(
-            <li class="text-[0.8rem] bg-cya lg:text-[1rem] w-fit cursor-pointer hover:text-white">
+            <li class="bg-cya lg:text-[1rem] w-fit cursor-pointer hover:text-white">
                 <a href={`/${post.id}`}>
                   <span> [</span>
                   <span class="hover:border-b-2 border-dotted">{post.data.title}</span>
