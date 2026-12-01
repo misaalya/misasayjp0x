@@ -1,5 +1,5 @@
 ---
-title: 'Nama Ku, Nama Mu, dan Kita'
+title: 'Nama mu, dan Segalanya'
 description: 'Lorem ipsum dolor sit amet'
 pubDate: '1 December 2026'
 ---
