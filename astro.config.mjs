@@ -16,8 +16,8 @@ export default defineConfig({
   fonts: [
       {
         provider: fontProviders.google(),
-        name: 'Libre Franklin',
-        cssVariable: '--font-libre-franklin',
+        name: 'Source Code Pro',
+        cssVariable: '--font-source-code-pro',
         weights: [400, 500, 600, 700, 800],
         styles: ['normal', 'italic'],
         fallbacks: ['sans-serif']

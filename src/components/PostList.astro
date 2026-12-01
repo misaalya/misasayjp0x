@@ -12,12 +12,12 @@ const posts = (await getCollection('post')).sort(
 <!-- :) -->
 <section aria-label="Daftar Artikel" class="flex flex-col">
     
-    <ul class=" flex flex-col text-dimmed-2 ">
+    <ul class="flex flex-col gap-2 lg:gap-0">
         {posts.map( post =>(
-            <li class="">
-                <a href={`/${post.id}`}>
+            <li>
+                <a href={`/${post.id}`} class="text-white/10! lg:text-white/50! hover:text-white! transition text-3xl lg:text-[1rem]">
                   <span></span>
-                  <span class="border-b-2 border-dotted ">{post.data.title}</span>
+                  <span class="border-b-3 lg:border-b border-dashed ">{post.data.title}</span>
                   <span></span>
                 </a>
             </li>

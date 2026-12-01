@@ -3,28 +3,31 @@ import MainLayout from "./MainLayout.astro";
 import FormattedDate from "../components/FormattedDate.astro";
 
 const { title, pubDate, updatedDate } = Astro.props;
+const {slug} = Astro.params;
 ---
 
 <MainLayout title={title} bodyClass="">
     <main class="w-full max-w-3xl mx-auto px-3.5 sm:px-8 md:px-10 py-8 sm:py-16 text-white">
         <article>
-            <header class="mb-8 flex flex-col sm:flex-row sm:justify-between sm:items-baseline gap-2 sm:gap-6">
-                <h1 class="">
-                    <span class="">
-                        {title}
-                    </span>
-                </h1>
-                <div class="text-sm text-dimmed-2 shrink-0">
-                    <FormattedDate date={pubDate} />
-                    {updatedDate && (
-                        <div class="last-updated-on mt-0.5">
-                            Last updated on <FormattedDate date={updatedDate} />
-                        </div>
-                    )}
+            <header class="mb-4">
+                <a href="/">/</a>
+                <div class="flex w-full justify-between items-baseline gap-3">
+                    <h1 class="mb-2! pb-0!">
+                            {title}
+                    </h1>
+                    <div class="text-sm text-dimmed-2 shrink-0">
+                        <FormattedDate date={pubDate} />
+                        {updatedDate && (
+                            <div class="last-updated-on mt-0.5">
+                                Last updated on <FormattedDate date={updatedDate} />
+                            </div>
+                        )}
+                    </div>
                 </div>
+                
             </header>
 
-            <div>
+            <div class="font-sans!">
                 <slot />
             </div>
         </article>

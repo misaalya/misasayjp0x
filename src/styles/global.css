@@ -7,9 +7,8 @@
     --color-dimmed-1: #CCCCCC;
     --color-dimmed-2: #B8B8B8;
     --color-link-hover: #8ECCDD;
-
-    --font-sans: var(--font-libre-franklin);
 }
+
 
 body pre {
   scrollbar-width: none;
@@ -27,18 +26,21 @@ body pre::-webkit-scrollbar {
 
 .markdown-body {
   --bgColor-default: var(--color-base-background);
+  letter-spacing: 0px;
 }
 
 .markdown-body h1, .markdown-body h2, .markdown-body h3, .markdown-body h4, .markdown-body h5 {
     @apply border-b-0!;
 }
 
-.markdown-body a {
-    @apply text-white;
+.markdown-body ul,
+.markdown-body ol {
+  padding-left: 0;
+  list-style-position: inside;
 }
 
-.markdown-body ul {
-  list-style: disc outside !important;
+.markdown-body a {
+    @apply text-white;
 }
 
 .markdown-body a {
