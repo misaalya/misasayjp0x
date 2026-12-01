@@ -1,5 +1,5 @@
 ---
-title: '-'
+title: '.'
 description: 'Lorem ipsum dolor sit amet'
 pubDate: '29 November 2026'
 ---
