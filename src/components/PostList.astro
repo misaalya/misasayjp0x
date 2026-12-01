@@ -1,26 +1,27 @@
 ---
-import { Image } from 'astro:assets';
 import { getCollection } from 'astro:content';
+import FormattedDate from './FormattedDate.astro';
 
 const posts = (await getCollection('post')).sort(
 	(a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf(),
 );
-
 ---
 
-
 <!-- :) -->
-<section aria-label="Daftar Artikel" class="flex flex-col">
-    
-    <ul class="flex flex-col gap-2 lg:gap-0">
-        {posts.map( post =>(
-            <li>
-                <a href={`/${post.id}`} class="text-white/10! lg:text-white/50! hover:text-white! transition text-3xl lg:text-[1rem]">
-                  <span></span>
-                  <span class="border-b-3 lg:border-b border-dashed ">{post.data.title}</span>
-                  <span></span>
-                </a>
-            </li>
-        ))}
-    </ul>
+<section aria-label="Daftar Artikel">
+	<ul class="p-0! m-0! flex flex-col gap-2 sm:gap-1.5">
+		{posts.map((post) => (
+			<li class="m-0! flex flex-col sm:flex-row sm:items-baseline">
+				<span class="sm:w-32 shrink-0">
+					<FormattedDate date={post.data.pubDate} />
+				</span>
+				<a
+					href={`/${post.id}`}
+					class="w-fit visited:text-garis! hover:no-underline! border-b-2 border-dotted border-transparent hover:border-current"
+				>
+					{post.data.title}
+				</a>
+			</li>
+		))}
+	</ul>
 </section>

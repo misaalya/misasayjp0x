@@ -2,13 +2,15 @@
 @import "github-markdown-css/github-markdown.css";
 
 @theme {
-    --color-base-background: @fafafa;
-    --color-garis: #B98EB2;
-    --color-dimmed-1: #CCCCCC;
-    --color-dimmed-2: #B8B8B8;
-    --color-link-hover: #8ECCDD;
-}
+    --color-base-background: #1d3a3c;
+    --color-base-text: #f3eedf;
+    --color-garis: #c4b5dc;
+    --color-dimmed-1: #d8dfd9;
+    --color-dimmed-2: #8eadac;
+    --color-link-hover: #9ad3ce;
 
+    --font-mono: var(--font-source-code-pro), monospace;
+}
 
 body pre {
   scrollbar-width: none;
@@ -25,24 +27,13 @@ body pre::-webkit-scrollbar {
 }
 
 .markdown-body {
+  color-scheme: dark;
   --bgColor-default: var(--color-base-background);
-  letter-spacing: 0px;
-}
-
-.markdown-body h1, .markdown-body h2, .markdown-body h3, .markdown-body h4, .markdown-body h5 {
-    @apply border-b-0!;
-}
-
-.markdown-body ul,
-.markdown-body ol {
-  padding-left: 0;
-  list-style-position: inside;
-}
-
-.markdown-body a {
-    @apply text-white;
-}
-
-.markdown-body a {
-  @apply text-white no-underline! hover:no-underline! hover:text-blue-400!;
+  --bgColor-muted: #162e30;
+  --bgColor-neutral-muted: #0f232566;
+  --fgColor-default: var(--color-dimmed-1);
+  --fgColor-muted: var(--color-dimmed-2);
+  --fgColor-accent: var(--color-link-hover);
+  --borderColor-default: #2f5355;
+  --borderColor-muted: #2f5355b3;
 }
