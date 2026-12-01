@@ -13,38 +13,17 @@ export default defineConfig({
 
   fonts: [
       {
-          provider: fontProviders.local(),
-          name: 'Atkinson',
-          cssVariable: '--font-atkinson',
-          fallbacks: ['sans-serif'],
-          options: {
-              variants: [
-                  {
-                      src: ['./src/assets/fonts/atkinson-regular.woff'],
-                      weight: 400,
-                      style: 'normal',
-                      display: 'swap',
-                  },
-                  {
-                      src: ['./src/assets/fonts/atkinson-bold.woff'],
-                      weight: 700,
-                      style: 'normal',
-                      display: 'swap',
-                  },
-              ],
-          },
-  },
-  {
-    provider: fontProviders.google(),
-    name: 'Inter',
-    cssVariable: '--font-inter',
-    weights: [400, 500, 600, 700],
-    styles: ['normal', 'italic'],
-    fallbacks: ['sans-serif']
+        provider: fontProviders.google(),
+        name: 'Libre Franklin',
+        cssVariable: '--font-libre-franklin',
+        weights: [400, 500, 600, 700, 800],
+        styles: ['normal', 'italic'],
+        fallbacks: ['sans-serif']
       }
-],
-
-  vite: {
-    plugins: [tailwindcss()],
-  },
+    ],
+    
+      vite: {
+        plugins: [tailwindcss()],
+      },
+      
 });
