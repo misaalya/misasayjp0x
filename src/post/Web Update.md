@@ -14,6 +14,4 @@ juga, aku juga ada ubah yang awalnya menggunakan @tailwindncss/typography, sekar
 |:--|--|
 |sebelum|sesudah|
 
-tidak teralu banyak perubahan baik visual maupun foldernya, cuman redesign komponen yang udah ada.
-
-Astro seru.
+tidak teralu banyak perubahan baik visual maupun struktur foldernya, cuman redesign komponen yang udah ada.
