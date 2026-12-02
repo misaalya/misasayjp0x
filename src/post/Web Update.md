@@ -8,7 +8,7 @@ oke... hear me out, aku ngerapiin naming variable css pake gemini neon cuz it ta
 
 tapi tapi tapi aku juga ada 'baikin' kerjaannya Neon karena di overengineering dan desainnya jelek IMO.
 
-jadi aku jadikan dia 'alat bantu ketik' :D :D :D dan menodai repo ini dengan agent fuck
+jadi aku jadikan dia 'alat bantu ketik' :D dan membiarkan agent menyentuh repo ini...
 
 oh ya, pemisahan bulan, dan ../ itu bukan dibikin Neon ya!! (⁠￣⁠ヘ⁠￣⁠;⁠)
 juga, aku ubah yang awalnya pake prose plugin typography dari tailwind, sekarang pake [github-markdown-css](https://github.com/sindresorhus/github-markdown-css).
