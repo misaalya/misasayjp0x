@@ -10,6 +10,6 @@ const month = date.toLocaleDateString('en-US', { month: 'short' });
 const year = date.getFullYear();
 ---
 
-<time datetime={date.toISOString()} class="font-mono text-[15px] text-dimmed-2">
+<time datetime={date.toISOString()} class="font-mono text-[15px] text-muted">
 	{day} {month}, {year}
 </time>

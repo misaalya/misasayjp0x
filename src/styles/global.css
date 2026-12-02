@@ -2,12 +2,12 @@
 @import "github-markdown-css/github-markdown.css";
 
 @theme {
-    --color-base-background: #1d3a3c;
-    --color-base-text: #f3eedf;
-    --color-garis: #c4b5dc;
-    --color-dimmed-1: #d8dfd9;
-    --color-dimmed-2: #8eadac;
-    --color-link-hover: #9ad3ce;
+    --color-bg: #faf9f5;
+    --color-heading: #1d3a3c;
+    --color-body: #2c4e50;
+    --color-muted: #6b8b8c;
+    --color-link: #246b68;
+    --color-visited: #6e5a8f;
 
     --font-mono: var(--font-source-code-pro), monospace;
 }
@@ -27,13 +27,13 @@ body pre::-webkit-scrollbar {
 }
 
 .markdown-body {
-  color-scheme: dark;
-  --bgColor-default: var(--color-base-background);
-  --bgColor-muted: #162e30;
-  --bgColor-neutral-muted: #0f232566;
-  --fgColor-default: var(--color-dimmed-1);
-  --fgColor-muted: var(--color-dimmed-2);
-  --fgColor-accent: var(--color-link-hover);
-  --borderColor-default: #2f5355;
-  --borderColor-muted: #2f5355b3;
+  color-scheme: light;
+  --bgColor-default: var(--color-bg);
+  --bgColor-muted: #f0efe9;
+  --bgColor-neutral-muted: #8eadac29;
+  --fgColor-default: var(--color-body);
+  --fgColor-muted: var(--color-muted);
+  --fgColor-accent: var(--color-link);
+  --borderColor-default: #dcdbd4;
+  --borderColor-muted: #dcdbd4b3;
 }
