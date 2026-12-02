@@ -5,23 +5,42 @@ import FormattedDate from './FormattedDate.astro';
 const posts = (await getCollection('post')).sort(
 	(a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf(),
 );
+
+let prevMonth = "";
 ---
 
 <!-- :) -->
 <section aria-label="Daftar Artikel">
 	<ul class="p-0! m-0! flex flex-col gap-2 sm:gap-1.5">
-		{posts.map((post) => (
-			<li class="m-0! flex flex-col sm:flex-row sm:items-baseline">
-				<span class="sm:w-32 shrink-0">
-					<FormattedDate date={post.data.pubDate} />
-				</span>
-				<a
-					href={`/${post.id}`}
-					class="w-fit visited:text-visited! hover:no-underline! border-b-2 border-dotted border-transparent hover:border-current"
-				>
-					{post.data.title}
-				</a>
-			</li>
-		))}
+		{posts.map((post) => {
+			const currentMonth = post.data.pubDate.toLocaleDateString('id-ID', {
+				month: 'long',
+				year: 'numeric',
+			});
+
+			const isNewMonth = currentMonth !== prevMonth;
+			prevMonth = currentMonth;
+
+			return (
+				<>
+					{isNewMonth && (
+						<li class="font-medium text-lg mt-4 first:mt-0 list-none text-muted">
+							{currentMonth}
+						</li>
+					)}
+					<li class="ml-2! flex flex-col sm:flex-row sm:items-baseline gap-2">
+						<span class="shrink-0">
+							<FormattedDate date={post.data.pubDate} dayOnly/>
+						</span>
+						<a
+							href={`/${post.id}`}
+							class="w-fit visited:text-visited! hover:no-underline! border-b-2 border-dotted border-transparent hover:border-current"
+						>
+							{post.data.title}
+						</a>
+					</li>
+				</>
+			);
+		})}
 	</ul>
 </section>
