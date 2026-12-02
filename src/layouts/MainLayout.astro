@@ -26,8 +26,25 @@ const {
 	<title>{title}</title>
 	<meta name="description" content={description} />
 </head>
-<body class="markdown-body font-sans! min-h-dvh flex justify-center ">
-	<main class={`w-full sm:w-auto min-w-0 ${containerClass} p-5 leading-[1.6] flex flex-col gap-6`}>
+<body class="markdown-body font-sans! min-h-dvh flex justify-center">
+	<div
+		aria-hidden="true"
+		transition:persist="bg-video"
+		class="fixed inset-0 z-0 overflow-hidden pointer-events-none select-none"
+	>
+		<video
+			src="/background.mp4"
+			autoplay
+			muted
+			loop
+			playsinline
+			preload="auto"
+			class="w-full h-full object-cover"
+		></video>
+		<div class="absolute inset-0 bg-bg/85"></div>
+	</div>
+
+	<main class={`relative z-10 w-full sm:w-auto min-w-0 ${containerClass} p-5 leading-[1.6] flex flex-col gap-6`}>
 		<slot />
 	</main>
 </body>
