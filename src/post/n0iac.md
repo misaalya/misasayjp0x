@@ -1,5 +1,5 @@
 ---
-title: 'Menangis Butuh Alasan'
+title: 'n0iac'
 description: 'Lorem ipsum dolor sit amet'
 pubDate: '1 December 2026'
 ---
