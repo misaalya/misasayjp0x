@@ -9,13 +9,9 @@ const { title, description, pubDate, updatedDate } = Astro.props;
 	<article class="flex flex-col gap-6 lg:mt-6">
 		<header class="flex flex-col gap-2">
 			<h1 class="m-0! pb-0! border-b-0! text-heading!">
-			<a
-				href={`/`}
-				class="text-muted! hover:text-link! hover:no-underline! bg-clip-content inline-block leading-none border-b-3 border-dotted border-transparent hover:border-current"
-			>
+				<a href="/" class="mr-2 text-muted! hover:text-link!">
 				../
-			</a>
-				{" " + title}
+				</a>{title}
 			</h1>
 			<div class="flex flex-col gap-1">
 				<FormattedDate date={pubDate} />
