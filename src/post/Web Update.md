@@ -16,4 +16,4 @@ juga, aku juga ada ubah yang awalnya menggunakan @tailwindncss/typography, sekar
 
 tidak teralu banyak perubahan baik visual maupun foldernya, cuman redesign komponen yang udah ada.
 
-Astro bikin ini jadi menyenangkan lagi. Bikin aku larp era internet awal
+Astro seru.
