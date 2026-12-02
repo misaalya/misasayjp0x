@@ -11,7 +11,7 @@ let prevMonth = "";
 
 <!-- :) -->
 <section aria-label="Daftar Artikel">
-	<ul class="p-0! m-0! flex flex-col gap-2 sm:gap-1.5">
+	<ul class="p-0! m-0! flex flex-col">
 		{posts.map((post) => {
 			const currentMonth = post.data.pubDate.toLocaleDateString('id-ID', {
 				month: 'long',
@@ -24,12 +24,12 @@ let prevMonth = "";
 			return (
 				<>
 					{isNewMonth && (
-						<li class="font-medium text-lg mt-4 first:mt-0 list-none text-muted">
+						<li class="font-medium text-base sm:text-lg mt-4 first:mt-0 list-none text-muted">
 							{currentMonth}
 						</li>
 					)}
-					<li class="ml-2! flex flex-row sm:items-baseline gap-2">
-						<span class="shrink-0">
+					<li class="ml-2! flex flex-row items-baseline gap-2 text-sm sm:text-base">
+						<span class="shrink-0 [&_time]:text-[13px] sm:[&_time]:text-[15px]">
 							<FormattedDate date={post.data.pubDate} dayOnly/>
 						</span>
 						<a
